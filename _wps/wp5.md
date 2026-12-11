@@ -3,8 +3,9 @@ wpnum:
 title: "WP5: Credility"
 collection: wps
 permalink: /wps/wp5
-image: 
+image: WP5 image.png
 ---
+
 
 
 Work Package 5 (WP5) ensures that the Digital Twin and all supporting computer models are accurate, trustworthy, and ready for long-term use during and after the project.

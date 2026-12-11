@@ -3,7 +3,7 @@ wpnum: 1
 title: "WP1: Patient/clinical scale"
 collection: wps
 permalink: /wps/wp1
-image: slide_wp1.png
+image: schéma global WP.png
 ---
 
 **Work Package 1 (WP1)** focuses on gathering real-world clinical and movement data from knee revision patients to predict their recovery outcomes.

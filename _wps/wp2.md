@@ -3,7 +3,7 @@ wpnum: 2
 title: "WP2: Joint/Implant"
 collection: wps
 permalink: /wps/wp2
-image: slide_wp2.png
+image: WP2 image.png
 ---
 
 

@@ -3,7 +3,7 @@ wpnum: 3
 title: "WP3: Bone/Cell scale"
 collection: wps
 permalink: /wps/wp3
-image: slide_wp3.png
+image: WP3 image.png
 ---
 
 **Work Package 3 (WP3)** looks at the microscopic level, using patient data and joint simulations to predict how bone tissue and cells respond to the knee implant.

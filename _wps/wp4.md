@@ -3,7 +3,7 @@ wpnum: 4
 title: "WP4: Digital Twin"
 collection: wps
 permalink: /wps/wp4
-image: slide_wp4.png
+image: WP4 image.png
 ---
 
 
